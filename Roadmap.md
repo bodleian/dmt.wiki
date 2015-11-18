@@ -15,7 +15,7 @@
 
 * display labels/metadata (using UI decisions/mockup)
 * manifest editor - attribute/value pairs (label, description, thumbnail, viewing hint/direction, licensing, logo, related/seeAlso, others?)
-* drag and drop options (quick round up of libraries and test)
+* drag and drop options [example](https://github.com/bodleian/dmt/tree/master/ui-explorations/drag-n-drop)
 
 ## Start with sequences and canvases
 
