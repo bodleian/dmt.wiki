@@ -4,7 +4,7 @@
 
 * functionality flow
 * explore saving on browser/state machine/session (check how annotation is being done)
-* mockup of UI elements
+* [mockup of UI elements](https://projects.invisionapp.com/share/CT3BSFX3M#/screens)
 
 ## Initialise basic core operations
 
