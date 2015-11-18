@@ -1,5 +1,7 @@
 # Phase 1
 
+This is the rough outline of tasks for the online editor, there are more sub-tasks to be added; and more on other phases of development.
+
 ## Planning UI and its functionality to perform basic core operations
 
 * functionality flow
